@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "海事招投标采购机会雷达"
+display_name_en: "Maritime Tender & Procurement Opportunity Radar"
+short_description: "发现海事监管、搜救救助与航标助航机会"
+description: "查询海事信息化、VTS与AIS、船舶检验船级、海上搜救救助、船员培训及航标助航公告；默认全国近30天第1页，分析最多5页样本。"
+default_prompt: "使用 $maritime-procurement-opportunity-radar 查找海事招投标采购机会，按公告原文核验标的类型、金额口径与关键时间。"
+examples_zh:
+  - "查全国近30天海事监管与公共服务招投标采购公告，先看第1页。"
+  - "查沿海海事VTS、AIS、航标与搜救装备项目，区分系统、设备与服务。"
+  - "分析近6个月海事公告的地区、标的类型和采购阶段分布，说明样本范围。"
+examples_en:
+  - "Find nationwide maritime administration and public service tender notices from the past 30 days, starting with page one."
+  - "Find coastal VTS, AIS, aids to navigation and search-and-rescue equipment projects, separating systems, equipment and services."
+  - "Analyze the regional, subject-type and procurement-stage distribution of maritime notices over six months, stating the sample scope."
+interface:
+  display_name: "海事招投标采购机会雷达"
+  short_description: "发现海事监管、搜救救助与航标助航机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $maritime-procurement-opportunity-radar 查找海事招投标采购机会。"
